@@ -2,7 +2,7 @@
 
 Progetto di gruppo per il corso di **Introduzione alla Programmazione** della laurea magistrale in *Dati, Metodi e Modelli per le Scienze Linguistiche* (Università di Bologna).
 
-**Autrici e autori:** Martina Dicorato, Fabbri, Mezzalana, Scaringello
+**Autrici e autori:** Martina Dicorato, Alessia Fabbri, Jaqueline Mezzalana, Alessandro Scaringello
 
 ## Domanda di ricerca
 
